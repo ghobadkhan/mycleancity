@@ -32,6 +32,7 @@ export const page = html`<!doctype html>
       <mcc-issue id="why"></mcc-issue>
       <mcc-actions id="actions"></mcc-actions>
       <mcc-progress id="progress"></mcc-progress>
+      <mcc-blog id="blog"></mcc-blog>
       <mcc-goal id="goal"></mcc-goal>
       <mcc-contact id="contact"></mcc-contact>
     </main>

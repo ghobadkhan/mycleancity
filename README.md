@@ -39,17 +39,16 @@ Lit SSR is a Lit Labs package; see [Lit Labs](https://lit.dev/docs/libraries/lab
 
 ```sh
 npm install
-npm run build
+make build
 ```
 
-Serve the generated `dist/` directory:
+Run the local development server:
 
 ```sh
-source .venv/bin/activate
-livereload -p 8000 dist
+make dev
 ```
 
-Open [http://localhost:8000](http://localhost:8000). Press `Ctrl+C` to stop the server. Run `npm run build` again after any change to `src/` or `assets/`.
+Open [http://localhost:8000](http://localhost:8000). Press `Ctrl+C` to stop the server. `make dev` builds the site before serving `dist/`; run `make build` again after changes to `src/` or `assets/`. Override the server port with `make dev PORT=8080`.
 
 ## Editing workflow
 
@@ -116,13 +115,12 @@ In **Domains**, enable **Force HTTPS Redirect** for the domain once a valid SSL 
 If your cPanel account has SSH access, [scripts/deploy.py](scripts/deploy.py) does steps 2 and 4 for you. It zips the contents of `dist/`, copies the archive with `scp`, extracts it into the remote directory with `unzip`, and deletes the archive. It needs Python 3 locally, and `scp`, `ssh`, and `unzip` available locally and on the server.
 
 ```sh
-npm run build
-python3 scripts/deploy.py user@example.com public_html
+make deploy TARGET=user@example.com REMOTE_DIR=public_html
 # non-default SSH port:
-python3 scripts/deploy.py -p 2222 user@example.com public_html
-# deploy a different source folder (default: dist/):
-python3 scripts/deploy.py -s path/to/folder user@example.com public_html
+make deploy TARGET=user@example.com REMOTE_DIR=public_html DEPLOY_ARGS="-p 2222"
 ```
+
+`make deploy` builds the site before running `scripts/deploy.py`. For other script options, pass them through `DEPLOY_ARGS`.
 
 Existing files with the same names are overwritten. Files that no longer exist in `dist/` are not removed from the server.
 

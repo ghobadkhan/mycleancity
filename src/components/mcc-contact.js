@@ -67,6 +67,13 @@ export class MccContact extends LitElement {
 
   // Mailchimp's JSONP endpoint reports success or failure without exposing any key.
   _subscribe(event) {
+    // Mailchimp asked for a captcha, which only its hosted page can show: let the native post open it.
+    if (this._captchaRequired) {
+      this._captchaRequired = false;
+      this._status = 'idle';
+      this._message = '';
+      return;
+    }
     event.preventDefault();
     const form = event.currentTarget;
     const email = form.elements.EMAIL.value.trim();
@@ -91,6 +98,11 @@ export class MccContact extends LitElement {
     window[callback] = (response) => {
       if (response.result === 'success') {
         finish('success', 'Almost done! Check your inbox and confirm your subscription.');
+        return;
+      }
+      if (/captcha/i.test(String(response.msg))) {
+        this._captchaRequired = true;
+        finish('error', 'Mailchimp needs a quick human check. Press Subscribe again to finish in a new tab.');
         return;
       }
       const text = String(response.msg || '').replace(/<[^>]*>/g, '').replace(/^\d+\s*-\s*/, '');
