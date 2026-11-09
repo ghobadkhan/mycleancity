@@ -12,9 +12,14 @@ We are based in Greater Toronto Area and naturally our focus is primary GTA. But
 ### sections
 1. Primary concern (including some numbers and stats about the problem)
 2. How we are addressing concern
-3. some numbers of what we've done
+3. The numbers: an alarm-style infographic with verified Toronto data (City litter audit, diversion rates, Auditor General findings). Global figures appear only as "awe" context. Add the campaign's own results here once there are real, verified numbers
 4. statement about our ultimate goal
 5. call to action/subscription/contact us
+
+### content rules
+
+- Statistics focus on Toronto. Numbers from elsewhere (Great Lakes, United States) are used sparingly, only when they are striking.
+- Every figure must trace to a source linked in the numbers section; do not invent campaign results.
 
 ## technical details
 

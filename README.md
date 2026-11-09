@@ -61,7 +61,7 @@ Open [http://localhost:8000](http://localhost:8000). Press `Ctrl+C` to stop the 
 
 Put campaign images in `assets/` and reference them as `assets/...`; the build publishes them under `landing/assets/`. `dist/` is generated; do not edit it.
 
-Before publishing, replace the clearly marked statistics and contact placeholders with verified information and destinations.
+Statistics in `src/components/mcc-issue.js` and `src/components/mcc-numbers.js` come from sources listed at the bottom of the numbers section. Refresh them when the City publishes new litter audits, diversion rates, or Auditor General reports. Replace the mailing-list and contact settings with real destinations before publishing.
 
 ## Deploying to cPanel
 

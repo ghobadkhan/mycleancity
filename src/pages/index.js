@@ -30,10 +30,10 @@ export const page = html`<!doctype html>
     <main id="main">
       <mcc-hero id="top"></mcc-hero>
       <mcc-issue id="why"></mcc-issue>
+      <mcc-numbers id="numbers"></mcc-numbers>
       <mcc-actions id="actions"></mcc-actions>
-      <mcc-progress id="progress"></mcc-progress>
-      <mcc-blog id="blog"></mcc-blog>
       <mcc-goal id="goal"></mcc-goal>
+      <mcc-blog id="blog"></mcc-blog>
       <mcc-contact id="contact"></mcc-contact>
     </main>
     <mcc-footer></mcc-footer>

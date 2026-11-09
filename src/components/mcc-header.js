@@ -6,7 +6,7 @@ const links = [
   { href: '#top', label: 'Home' },
   { href: '#why', label: 'The issue' },
   { href: '#actions', label: 'Take action' },
-  { href: '#progress', label: 'Progress' },
+  { href: '#numbers', label: 'The numbers' },
   { href: '#blog', label: 'Blog' },
   { href: '#goal', label: 'Our goal' },
   { href: '#contact', label: 'Get involved' },

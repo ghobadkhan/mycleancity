@@ -1,10 +1,10 @@
 import './mcc-splash.js';
 import './mcc-header.js';
-import './mcc-hero.js';
 import './mcc-issue.js';
-import './mcc-actions.js';
-import './mcc-progress.js';
-import './mcc-blog.js';
+import './mcc-numbers.js';
+import './mcc-hero.js';
 import './mcc-goal.js';
+import './mcc-actions.js';
+import './mcc-blog.js';
 import './mcc-contact.js';
 import './mcc-footer.js';

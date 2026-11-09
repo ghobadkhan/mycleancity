@@ -45,20 +45,20 @@ export class MccIssue extends LitElement {
         <div class="issue-grid">
           <h2 id="issue-title">Litter is a small act.<br><span>So is stopping it.</span></h2>
           <div class="issue-copy">
-            <p>One wrapper left behind changes a shared place. Across the Greater Toronto Area, our streets and public spaces deserve better than litter becoming part of the scenery.</p>
-            <p>Real local numbers make the problem easier to see. We’ll share verified figures here as they’re gathered.</p>
+            <p>One wrapper left behind changes a shared place. Across Toronto, our streets and public spaces deserve better than litter becoming part of the scenery.</p>
+            <p>The City sends auditors to the same 300 street sites to count what’s on the ground. In October 2022 they counted 3,887 large pieces of litter, 28.6% more than two years earlier. And that’s with 21,500 City bins on streets and in parks.</p>
           </div>
         </div>
-        <div class="fact-strip" aria-label="Local litter data placeholders">
+        <div class="fact-strip" aria-label="Toronto litter facts">
           <div class="fact-item">
-            <span class="fact-value">[Add figure]</span>
-            <span class="fact-caption">Verified local litter statistic</span>
+            <span class="fact-value">3,887</span>
+            <span class="fact-caption">Large litter pieces counted on 300 Toronto street sites</span>
           </div>
           <div class="fact-item">
-            <span class="fact-value">[Add source]</span>
-            <span class="fact-caption">Source and reporting date</span>
+            <span class="fact-value">21,500</span>
+            <span class="fact-caption">City litter bins on streets and in parks</span>
           </div>
-          <p class="fact-note">Replace placeholders with sourced, current GTA data before publishing.</p>
+          <p class="fact-note">Sources: City of Toronto 2022 Litter Audit (October 2022) and Solid Waste Management Services (2026). More numbers below.</p>
         </div>
       </section>
     `;
