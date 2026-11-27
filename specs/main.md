@@ -34,4 +34,4 @@ Try to suggest/implement elements that make the website as SEO friendly as possi
 
 ## Serving
 
-Run `npm run build`, then use `livereload -p 8000 dist` from the local virtual environment to serve the generated webpage. Deployment to cPanel is described in `README.md`.
+Run `make dev` to build and serve the site with BrowserSync and automatically rebuild changes in `src/`. Setup and deployment to cPanel are described in `README.md`.

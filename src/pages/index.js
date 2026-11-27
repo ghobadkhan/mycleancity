@@ -9,7 +9,7 @@ export const page = html`<!doctype html>
     <meta name="theme-color" content="#17231f">
     <title>My Clean City | Clear streets start with us</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="landing/styles.css">
     <script>
@@ -31,7 +31,7 @@ export const page = html`<!doctype html>
       <mcc-hero id="top"></mcc-hero>
       <mcc-issue id="why"></mcc-issue>
       <mcc-numbers id="numbers"></mcc-numbers>
-      <mcc-actions id="actions"></mcc-actions>
+      <mcc-indifference id="indifference"></mcc-indifference>
       <mcc-goal id="goal"></mcc-goal>
       <mcc-blog id="blog"></mcc-blog>
       <mcc-contact id="contact"></mcc-contact>

@@ -17,7 +17,8 @@ Lit SSR is a Lit Labs package; see [Lit Labs](https://lit.dev/docs/libraries/lab
 ├── assets/                  # Campaign photography
 ├── rollup.config.js         # Client bundle configuration
 ├── scripts/
-│   └── build.mjs            # Cleans dist/, bundles the client, renders pages with Lit SSR
+│   ├── build.mjs            # Cleans dist/, bundles the client, renders pages with Lit SSR
+│   └── dev.mjs              # Runs the dev server and rebuilds on source changes
 ├── specs/
 │   └── main.md              # Content and design notes
 └── src/
@@ -33,7 +34,6 @@ Lit SSR is a Lit Labs package; see [Lit Labs](https://lit.dev/docs/libraries/lab
 ## Requirements
 
 - Node.js and npm.
-- Optional, for the local server: the project-local Python virtual environment with `livereload`.
 
 ## Build and run locally
 
@@ -48,7 +48,7 @@ Run the local development server:
 make dev
 ```
 
-Open [http://localhost:8000](http://localhost:8000). Press `Ctrl+C` to stop the server. `make dev` builds the site before serving `dist/`; run `make build` again after changes to `src/` or `assets/`. Override the server port with `make dev PORT=8080`.
+Open [http://localhost:8000](http://localhost:8000). `make dev` builds the site, serves `dist/` with BrowserSync, and rebuilds and reloads automatically when files in `src/` change. Press `Ctrl+C` to stop both the watcher and server. For changes to `assets/`, run `make build` and refresh the browser manually. Override the server port with `make dev PORT=8080`, or run `npm run dev`.
 
 ## Editing workflow
 

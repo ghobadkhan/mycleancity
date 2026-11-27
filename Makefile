@@ -1,6 +1,5 @@
 NPM ?= npm
 PYTHON ?= python3
-LIVERELOAD ?= .venv/bin/livereload
 PORT ?= 8000
 TARGET ?=
 REMOTE_DIR ?= www
@@ -11,8 +10,8 @@ DEPLOY_ARGS ?=
 build:
 	$(NPM) run build
 
-dev: build
-	$(LIVERELOAD) -p "$(PORT)" dist
+dev:
+	PORT="$(PORT)" NPM="$(NPM)" $(NPM) run dev
 
 clean: 
 	rm -rf dist/*
